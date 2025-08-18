@@ -46,6 +46,7 @@ pipeline {
             }
             steps {
                 echo 'Deploying....'
+                echo "Hello, ${PERSON}, nice to meet you."
             }
         }
     }
