@@ -2,11 +2,19 @@ pipeline {
     agent {
         label "AGENT-1"
     }
+    environment {
+        COURSE = "JENKINS"
+    }
 
     stages {
         stage('Build') {
             steps {
-                echo 'Building..'
+                script {
+                    sh """
+                        echo 'Building..'
+                        env
+                    """
+                }
             }
         }
         stage('Test') {
