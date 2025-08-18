@@ -25,7 +25,7 @@ pipeline {
                         env
                         sleep 8
                         echo "hello ${params.PERSON}"
-                        echo "hello ${params.BIOGRAPHY}"  
+                        echo "hello NEW"  
                     """
                 }
             }
