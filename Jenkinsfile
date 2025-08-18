@@ -31,4 +31,5 @@ pipeline {
         failure {
             echo " failure hello"
         }
+    }
 }
