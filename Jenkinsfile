@@ -24,6 +24,7 @@ pipeline {
     post {
         always {
             echo " always hello"
+            deleteDir()
         }
         success {
             echo " success hello"
