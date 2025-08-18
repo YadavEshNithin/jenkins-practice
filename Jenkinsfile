@@ -24,7 +24,6 @@ pipeline {
                         echo 'Building..'
                         env
                         sleep 8
-                        echo "hello ${params.PERSON}
                     """
                 }
             }
