@@ -20,4 +20,15 @@ pipeline {
             }
         }
     }
+
+    post {
+        always {
+            echo " always hello"
+        }
+        success {
+            echo " success hello"
+        }
+        failure {
+            echo " failure hello"
+        }
 }
